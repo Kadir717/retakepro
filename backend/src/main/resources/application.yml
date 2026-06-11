@@ -1,0 +1,24 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://db:5432/cloudware
+    username: cloudware
+    password: cloudware_pass
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 2
+      connection-timeout: 20000
+
+server:
+  port: 8080
+  compression:
+    enabled: true
+    mime-types: application/json
+
+app:
+  instance-id: local-backend
+
+logging:
+  level:
+    root: INFO
+    com.cloudware: DEBUG
+    org.springframework.jdbc: WARN
